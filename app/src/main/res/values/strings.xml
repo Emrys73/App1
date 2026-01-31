@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Reader</string>
+    <string name="select_pdf">Select PDF</string>
+    <string name="no_pdf_selected">No PDF selected</string>
+    <string name="page_info">Page %1$d of %2$d</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="zoom_out">Zoom Out</string>
+    <string name="fit_width">Fit Width</string>
+    <string name="fit_page">Fit Page</string>
+    <string name="permission_required">Storage permission is required to read PDF files</string>
+</resources>
